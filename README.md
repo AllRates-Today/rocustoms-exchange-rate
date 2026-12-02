@@ -32,47 +32,47 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by Romania customs exchange rates — 37 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by Romania customs exchange rates — 37 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | RON | customs | 1.2929 |
-| AUD | RON | customs | 3.3368 |
-| BRL | RON | customs | 0.9444 |
-| CAD | RON | customs | 3.3794 |
-| CHF | RON | customs | 5.7547 |
-| CNY | RON | customs | 0.7113 |
-| CZK | RON | customs | 0.2195 |
-| DKK | RON | customs | 0.7131 |
-| EGP | RON | customs | 0.0874 |
-| EUR | RON | customs | 5.3297 |
-| GBP | RON | customs | 6.3631 |
-| HKD | RON | customs | 0.6052 |
-| HUF | RON | customs | 0.014576 |
-| IDR | RON | customs | 0.000264 |
-| ILS | RON | customs | 1.5355 |
-| INR | RON | customs | 0.0503 |
-| ISK | RON | customs | 0.039131 |
-| JPY | RON | customs | 0.030032 |
-| KRW | RON | customs | 0.003586 |
-| MDL | RON | customs | 0.2648 |
-| MXN | RON | customs | 0.2567 |
-| MYR | RON | customs | 1.1639 |
-| NOK | RON | customs | 0.5068 |
-| NZD | RON | customs | 2.7009 |
-| PHP | RON | customs | 0.0749 |
-| PLN | RON | customs | 1.2209 |
-| RSD | RON | customs | 0.0454 |
-| RUB | RON | customs | 0.0578 |
-| SEK | RON | customs | 0.4796 |
-| SGD | RON | customs | 3.7163 |
-| THB | RON | customs | 0.1412 |
-| TRY | RON | customs | 0.0957 |
-| UAH | RON | customs | 0.1054 |
-| USD | RON | customs | 4.7489 |
-| XAU | RON | customs | 19575.135 |
-| XDR | RON | customs | 6.4382 |
-| ZAR | RON | customs | 0.2893 |
+| AED | RON | customs | 1.3267 |
+| AUD | RON | customs | 3.2794 |
+| BRL | RON | customs | 0.8432 |
+| CAD | RON | customs | 3.4046 |
+| CHF | RON | customs | 5.7872 |
+| CNY | RON | customs | 0.731 |
+| CZK | RON | customs | 0.2191 |
+| DKK | RON | customs | 0.7152 |
+| EGP | RON | customs | 0.0906 |
+| EUR | RON | customs | 5.3459 |
+| GBP | RON | customs | 6.4192 |
+| HKD | RON | customs | 0.621 |
+| HUF | RON | customs | 0.014546 |
+| IDR | RON | customs | 0.000267 |
+| ILS | RON | customs | 1.4995 |
+| INR | RON | customs | 0.0521 |
+| ISK | RON | customs | 0.039021 |
+| JPY | RON | customs | 0.030592 |
+| KRW | RON | customs | 0.003657 |
+| MDL | RON | customs | 0.2653 |
+| MXN | RON | customs | 0.2634 |
+| MYR | RON | customs | 1.1838 |
+| NOK | RON | customs | 0.503 |
+| NZD | RON | customs | 2.678 |
+| PHP | RON | customs | 0.0765 |
+| PLN | RON | customs | 1.2121 |
+| RSD | RON | customs | 0.0455 |
+| RUB | RON | customs | 0.0592 |
+| SEK | RON | customs | 0.48 |
+| SGD | RON | customs | 3.7788 |
+| THB | RON | customs | 0.1435 |
+| TRY | RON | customs | 0.0965 |
+| UAH | RON | customs | 0.1077 |
+| USD | RON | customs | 4.8725 |
+| XAU | RON | customs | 18361.589 |
+| XDR | RON | customs | 6.5494 |
+| ZAR | RON | customs | 0.2849 |
 
 </details>
 

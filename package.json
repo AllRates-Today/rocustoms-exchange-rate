@@ -1,6 +1,6 @@
 {
   "name": "rocustoms-exchange-rate",
-  "version": "1.3.34",
+  "version": "1.3.35",
   "description": "Official Romania customs exchange rates (Romania) monthly exchange rates — 38 currencies vs RON, history since 2016. Zero-dependency Node.js/TypeScript client.",
   "keywords": [
     "rocustoms",
